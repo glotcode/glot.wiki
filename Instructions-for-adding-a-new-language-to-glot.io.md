@@ -14,6 +14,6 @@ To add the language to the glot.io website a handful of function clauses has to 
 To make it easy for people to add new languages it is not required to compile and test the code in the above repositories, you could potentially add a new language using only the github editor. Don't worry if you make a mistake in the pull request, new languages will be tested and any mistakes will be corrected before deployment.  Good luck.
 
 ##### Examples
-- [glot-containers](https://github.com/prasmussen/glot-containers/commit/1c2cff35d2b7f2b16919789f3b0808c3568aff58)
-- [glot-code-runner](https://github.com/prasmussen/glot-code-runner/commit/4ad2f413908ce1316b545480e77afab8fc4c74b0)
+- [glot-containers](https://github.com/prasmussen/glot-containers/commit/0707b1b36561b6f45b75f1d74a5a2ef2a82185c8)
+- [glot-code-runner](https://github.com/prasmussen/glot-code-runner/commit/4394b44c56bce9a2fed22d13882bcdc28e4ee5cd)
 - [glot-www](https://github.com/prasmussen/glot-www/commit/9181b40c8e6ffab3fe6171e3032ada7180c80c0a)
