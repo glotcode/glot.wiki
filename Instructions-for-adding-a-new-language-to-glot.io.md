@@ -12,6 +12,6 @@ The code-runner runs inside the docker image and compiles and runs code for the 
 To add the language to the glot.io website a handful of function clauses has to be added to `Model/Language.hs`. If a svg logo is available it can be put into the `static/img/` folder. A png with 380px width can also be added, this is used for open graph meta tags, etc. The png can be created from the svg using this command: `rsvg-convert -w 380 language.svg -o language.svg.png`. See example below.
 
 ##### Examples
-- [glot-containers](https://github.com/prasmussen/glot-containers/commit/0707b1b36561b6f45b75f1d74a5a2ef2a82185c8)
-- [glot-code-runner](https://github.com/prasmussen/glot-code-runner/commit/4394b44c56bce9a2fed22d13882bcdc28e4ee5cd)
-- [glot-www](https://github.com/prasmussen/glot-www/commit/9181b40c8e6ffab3fe6171e3032ada7180c80c0a)
+- [glot-containers](https://github.com/prasmussen/glot-containers/commit/162a7d9a2909f555192029176192f0dbeff32c9f)
+- [glot-code-runner](https://github.com/prasmussen/glot-code-runner/commit/fbbc597dacd84282baa5ad05dbb526707267d86d)
+- [glot-www](https://github.com/prasmussen/glot-www/commit/8b41119c822bc841b8a0a0b09176806fff2b05ba)
